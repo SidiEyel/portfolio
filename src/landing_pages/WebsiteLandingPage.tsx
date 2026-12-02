@@ -41,14 +41,26 @@ const stats = [
 
 const skillGroups = [
   {
+    title: 'Frontend & Mobile',
+    icon: Sparkles,
+    skills: [
+      'React',
+      'Next.js (SSR / ISR)',
+      'TypeScript',
+      'TanStack Start',
+      'TanStack Query',
+      'Redux Toolkit',
+      'Tailwind CSS',
+      'React Native',
+      'Expo',
+      'React Navigation',
+      'Flutter',
+    ],
+  },
+  {
     title: 'Backend',
     icon: ServerCog,
     skills: ['Laravel / PHP', 'Node.js', 'Python (Django REST)', 'Spring Boot', 'Strapi', 'REST API design', 'Auth / authorization'],
-  },
-  {
-    title: 'Frontend',
-    icon: Sparkles,
-    skills: ['React', 'Next.js (SSR / ISR)', 'TypeScript', 'TanStack Start', 'Tailwind CSS', 'Flutter', 'React Native'],
   },
   {
     title: 'Data',
@@ -81,8 +93,8 @@ const experiences = [
     summary:
       'Bedel is a fintech super-app for Mauritania (iOS / Android): payments, recharge and gift cards, and 30+ digital services in one place.',
     highlights: [
-      'Design and implement Laravel + PostgreSQL backends exposing REST APIs consumed by React, Next.js, TanStack Start and React Native clients.',
-      'Built LLM-backed features for the in-app AI assistant (Arabic and French), workflow automation and customer support.',
+      'Build across the whole product: the React Native mobile app, the React / Next.js / TanStack Start web apps, and the Laravel + PostgreSQL REST APIs behind them.',
+      'Bedel AI - the LLM-backed assistant (Arabic and French), also used for workflow automation and customer support: I build its web app in TanStack Start and its mobile app in React Native.',
       'Phone-number + OTP authentication and secure payment flows via local wallets (Bankily).',
     ],
   },
@@ -92,7 +104,7 @@ const experiences = [
     period: 'Oct 2023 - Jun 2026',
     location: 'Nouakchott, Mauritania',
     summary:
-      'Shipped customer-facing products and internal platforms for private and public-sector clients.',
+      'Shipped customer-facing products and internal platforms for private and public-sector clients. Several government platforms are confidential and not listed here.',
     highlights: [
       'Sha6er - food-delivery platform: Flutter mobile app (iOS / Android, 4.6 stars) and Next.js web app; ordering, real-time order tracking with courier map, wallet payments, restaurateur dashboard.',
       'Smart Claim - claims-management SaaS: customizable claim forms, role-based access, real-time notifications, comment threads.',
@@ -174,9 +186,9 @@ const projects: {
     name: 'Bedel',
     tagline: 'BEDEL SARL - fintech super-app',
     description:
-      'Payments, recharge and gift cards, an Arabic / French AI assistant and 30+ digital services for Mauritania.',
-    technologies: ['Laravel', 'PostgreSQL', 'React Native', 'Next.js', 'LLM integration'],
-    features: ['OTP authentication', 'Wallet payments (Bankily)', 'In-app AI assistant', 'Multi-service marketplace'],
+      'Payments, recharge and gift cards, the Bedel AI assistant (Arabic / French) and 30+ digital services for Mauritania. I work across mobile, web and backend.',
+    technologies: ['React Native', 'TanStack Start', 'Next.js', 'Laravel', 'PostgreSQL', 'LLM integration'],
+    features: ['OTP authentication', 'Wallet payments (Bankily)', 'Bedel AI assistant (web + mobile)', 'Multi-service marketplace'],
     links: [
       { label: 'bedel.mr', href: 'https://bedel.mr/' },
       { label: 'App Store', href: 'https://apps.apple.com/mr/app/bedel/id6472602322' },
@@ -213,12 +225,16 @@ const projects: {
     links: [{ label: 'Live site', href: 'https://abgroupgiftcards.com/' }],
   },
   {
-    name: '@sidieyel/wysiwyg',
+    name: '@sidieyel/wysiwyg-editor',
     tagline: 'Open source - published on npm',
     description: 'Tiptap-based rich-text editor for React with a configurable toolbar and CSS-variable theming.',
     technologies: ['React', 'TypeScript', 'Tiptap', 'CI'],
     features: ['Configurable toolbar', 'Theming via CSS variables', 'Demo app and docs', 'Published package'],
-    links: [{ label: 'GitHub', href: 'https://github.com/SidiEyel/wysiwyg' }],
+    links: [
+      { label: 'Live demo', href: 'https://sidieyel.github.io/wysiwyg/' },
+      { label: 'GitHub', href: 'https://github.com/SidiEyel/wysiwyg' },
+      { label: 'npm', href: 'https://www.npmjs.com/package/@sidieyel/wysiwyg-editor' },
+    ],
   },
 ];
 
@@ -249,7 +265,7 @@ const openSource = [
 ];
 
 const automationItems = [
-  'Built the LLM-backed assistant inside the Bedel app, with Arabic and French support.',
+  'Built Bedel AI, the LLM-backed assistant of the Bedel app, on web (TanStack Start) and mobile (React Native), with Arabic and French support.',
   'Integrated document processing, verification and conversational assistants into internal business tools.',
   'Automating repetitive business processes with structured data and APIs.',
   'Building dashboards and data-driven interfaces for clearer operational visibility.',
@@ -279,7 +295,7 @@ const contactLinks = [
   { label: 'Email', value: 'sidi.eyel@gmail.com', href: 'mailto:sidi.eyel@gmail.com', icon: Mail },
   { label: 'Phone', value: '+222 31 31 49 23', href: 'tel:+22231314923', icon: Phone },
   { label: 'Location', value: 'Nouakchott, Mauritania', href: '#contact', icon: MapPin },
-  { label: 'LinkedIn', value: 'linkedin.com/in/sidieye', href: 'https://www.linkedin.com/in/sidieye', icon: Linkedin },
+  { label: 'LinkedIn', value: 'linkedin.com/in/sidi-eyel', href: 'https://www.linkedin.com/in/sidi-eyel', icon: Linkedin },
   { label: 'GitHub', value: 'github.com/SidiEyel', href: 'https://github.com/SidiEyel', icon: Github },
   { label: 'Portfolio', value: 'sidieyel.vercel.app', href: 'https://sidieyel.vercel.app/en', icon: ExternalLink },
 ];
@@ -321,7 +337,7 @@ export const WebsiteLandingPage = () => {
             <Image src={logo} alt="Sidi Eyel" width={40} height={40} className="h-10 w-10 rounded-md object-cover" />
             <div className="hidden leading-tight sm:block">
               <p className="text-sm font-semibold text-slate-950 dark:text-white">Sidi Eyel</p>
-              <p className="text-xs text-slate-500 dark:text-slate-400">Full-Stack Software Engineer</p>
+              <p className="text-xs text-slate-500 dark:text-slate-400">Software Engineer</p>
             </div>
           </Link>
           <nav className="hidden items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-300 lg:flex">
@@ -348,15 +364,15 @@ export const WebsiteLandingPage = () => {
             <div className="max-w-3xl">
               <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-teal-200 bg-teal-50 px-4 py-2 text-sm font-medium text-teal-800 dark:border-teal-300/20 dark:bg-teal-300/10 dark:text-teal-200">
                 <Rocket className="h-4 w-4" />
-                Full-stack development, AI integration, and digital transformation
+                Web, mobile and backend engineering, with AI integration
               </div>
               <h1 className="text-4xl font-semibold leading-tight text-slate-950 md:text-6xl lg:text-7xl dark:text-white">
-                Full-stack engineer shipping fintech, delivery and SaaS platforms.
+                Software engineer shipping fintech, delivery and SaaS products.
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-600 dark:text-slate-300">
-                I am Sidi Abdellah Mohamed Hassane Eyel, a full-stack software engineer (M.Sc. Computer Systems) working
-                with Laravel, React / Next.js, PostgreSQL and LLM integrations. Two apps I worked on are live on the
-                App Store and Google Play, and I contribute to React.
+                I am Sidi Abdellah Mohamed Hassane Eyel, a software engineer (M.Sc. Computer Systems) building web,
+                mobile and backend with React / Next.js, React Native, Laravel and PostgreSQL, plus LLM integrations.
+                Two apps I worked on are live on the App Store and Google Play, and I contribute to React.
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <a
@@ -667,8 +683,8 @@ export const WebsiteLandingPage = () => {
                   <p className="text-sm font-semibold uppercase tracking-[0.22em] text-teal-300 dark:text-teal-700">Contact</p>
                   <h2 className="mt-3 text-3xl font-semibold md:text-5xl">Let’s build something useful.</h2>
                   <p className="mt-5 max-w-xl text-lg leading-8 text-slate-300 dark:text-slate-600">
-                    Open to remote full-stack roles and freelance missions (GMT, full overlap with Europe). Laravel,
-                    React / Next.js, PostgreSQL and LLM integration.
+                    Open to remote frontend, mobile and full-stack roles and freelance missions (GMT, full overlap
+                    with Europe). React / Next.js, React Native, Laravel, PostgreSQL and LLM integration.
                   </p>
                 </div>
                 <div className="grid gap-3 sm:grid-cols-2">
